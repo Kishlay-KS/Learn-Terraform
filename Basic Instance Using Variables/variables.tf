@@ -25,5 +25,5 @@ variable "instance_type" {
 
 variable "project_name" {
   description = "project name"
-  default     = "Joyita-Project"
+  default     = "Kishlay-Project"
 }
